@@ -33,7 +33,6 @@ Stack
 
 Now
 ---
-  webudvikler praktik, Gyro Technology, Jan-Apr 2027
   open to part-time IT / AI / security in Copenhagen
   roadmap: move qwm-* plugins from FuckCode to qwm
 
